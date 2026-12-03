@@ -240,6 +240,7 @@ CLAUDE_ARTICLES: list[ClaudeArticleMeta] = [
     ClaudeArticleMeta(210, "claude-projects-beta-on-team-and-enterprise", "Claude projects are now in beta on Team and Enterprise plans", "2026-11-30"),
     ClaudeArticleMeta(211, "claude-mythos-5-2-in-aws-govcloud", "Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud", "2026-11-30"),
     ClaudeArticleMeta(212, "claude-managed-agents-for-amazon-bedrock", "Claude Managed Agents for Amazon Bedrock is now available in public preview", "2026-12-02"),
+    ClaudeArticleMeta(213, "run-claude-on-premises-via-AWS-AI-factories", "Run Claude on premises via AWS AI Factories", "2026-12-02"),
 ]
 
 
