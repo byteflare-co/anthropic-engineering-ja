@@ -238,6 +238,7 @@ CLAUDE_ARTICLES: list[ClaudeArticleMeta] = [
     ClaudeArticleMeta(208, "skills-over-mcp-tasks-and-more", "MCP servers can now ship skills, run tasks, and more with Claude", "2026-11-24"),
     ClaudeArticleMeta(209, "new-ways-to-build-with-claude-on-aws", "New ways to build with Claude on AWS", "2026-12-02"),
     ClaudeArticleMeta(210, "claude-projects-beta-on-team-and-enterprise", "Claude projects are now in beta on Team and Enterprise plans", "2026-11-30"),
+    ClaudeArticleMeta(211, "claude-mythos-5-2-in-aws-govcloud", "Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud", "2026-11-30"),
 ]
 
 
