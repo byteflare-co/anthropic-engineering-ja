@@ -243,6 +243,7 @@ CLAUDE_ARTICLES: list[ClaudeArticleMeta] = [
     ClaudeArticleMeta(213, "run-claude-on-premises-via-AWS-AI-factories", "Run Claude on premises via AWS AI Factories", "2026-12-02"),
     ClaudeArticleMeta(214, "understanding-the-business-value-of-claude-code", "Understanding the business value of Claude Code", "2026-12-03"),
     ClaudeArticleMeta(215, "how-anthropics-engineers-turn-ideas-into-ai-agents", "How Anthropic's engineers turn ideas into AI agents", "2026-12-07"),
+    ClaudeArticleMeta(216, "claude-tag-generally-available-in-slack", "Claude Tag is now generally available in Slack", "2026-12-08"),
 ]
 
 
