@@ -246,6 +246,7 @@ CLAUDE_ARTICLES: list[ClaudeArticleMeta] = [
     ClaudeArticleMeta(216, "claude-tag-generally-available-in-slack", "Claude Tag is now generally available in Slack", "2026-12-08"),
     ClaudeArticleMeta(217, "workload-authorization-grant", "Workload Authorization Grant: an open standard for secure agent access", "2026-12-08"),
     ClaudeArticleMeta(218, "intuit-quickbooks-in-claude", "Bringing QuickBooks Financial Platform into Claude", "2026-12-08"),
+    ClaudeArticleMeta(219, "explore-artifacts", "Find and build on artifacts your coworkers share", "2026-12-09"),
 ]
 
 
