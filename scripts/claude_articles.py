@@ -248,6 +248,7 @@ CLAUDE_ARTICLES: list[ClaudeArticleMeta] = [
     ClaudeArticleMeta(218, "intuit-quickbooks-in-claude", "Bringing QuickBooks Financial Platform into Claude", "2026-12-08"),
     ClaudeArticleMeta(219, "explore-artifacts", "Find and build on artifacts your coworkers share", "2026-12-09"),
     ClaudeArticleMeta(220, "async-tools", "Keep agents working while they wait for tools", "2026-12-09"),
+    ClaudeArticleMeta(221, "microsoft-purview-sensitivity-labels", "Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)", "2026-12-09"),
 ]
 
 
