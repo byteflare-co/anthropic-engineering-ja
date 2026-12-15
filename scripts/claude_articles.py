@@ -254,6 +254,7 @@ CLAUDE_ARTICLES: list[ClaudeArticleMeta] = [
     ClaudeArticleMeta(224, "introducing-reseller-program", "Introducing the reseller program for the Claude Partner Network", "2026-12-14"),
     ClaudeArticleMeta(225, "make-widgets", "Make your own phone widgets with Claude", "2026-12-14"),
     ClaudeArticleMeta(226, "auto-model-router", "Introducing a model router for Claude Enterprise", "2026-12-14"),
+    ClaudeArticleMeta(227, "dont-let-infrastructure-slow-down-your-agent-build", "Don't let infrastructure slow down your agent build", "2026-12-14"),
 ]
 
 
