@@ -6,7 +6,6 @@ selector_used: article
 slug: connect-plugins-with-claude-account
 source_url: https://claude.com/blog/connect-plugins-with-claude-account
 title: Let users sign up and connect to your plugin with their Claude account
----
 title_ja: Claude アカウントでプラグインへのサインアップと接続が可能に
 ---
 
