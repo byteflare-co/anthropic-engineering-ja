@@ -265,6 +265,7 @@ CLAUDE_ARTICLES: list[ClaudeArticleMeta] = [
     ClaudeArticleMeta(235, "jpmorganchase-expands-claude-code", "JPMorganChase expands Claude Code to more employees across the firm", "2026-11-09"),
     ClaudeArticleMeta(236, "talk-instead-of-type", "Talk instead of type with Claude in more apps and languages", "2026-12-17"),
     ClaudeArticleMeta(237, "offer-zero-data-retention-with-enterprise-frontier-safeguards", "Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers", "2026-12-17"),
+    ClaudeArticleMeta(238, "how-teams-evaluate-new-models", "How to evaluate new models: four best practices from six teams", "2026-12-17"),
 ]
 
 
