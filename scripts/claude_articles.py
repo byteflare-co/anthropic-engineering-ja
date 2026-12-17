@@ -259,6 +259,7 @@ CLAUDE_ARTICLES: list[ClaudeArticleMeta] = [
     ClaudeArticleMeta(229, "how-the-claude-code-team-uses-artifacts", "How the Claude Code team uses Artifacts", "2026-12-16"),
     ClaudeArticleMeta(230, "connect-plugins-with-claude-account", "Let users sign up and connect to your plugin with their Claude account", "2026-12-16"),
     ClaudeArticleMeta(231, "claude-for-microsoft-365-enterprise", "Advancing Claude for Microsoft 365", "2026-12-16"),
+    ClaudeArticleMeta(232, "uber-s-ciso-on-building-an-insider-threat-program-for-ai", "Uber's CISO on building an insider threat program for AI", "2026-10-13"),
 ]
 
 
