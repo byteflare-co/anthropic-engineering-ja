@@ -261,6 +261,7 @@ CLAUDE_ARTICLES: list[ClaudeArticleMeta] = [
     ClaudeArticleMeta(231, "claude-for-microsoft-365-enterprise", "Advancing Claude for Microsoft 365", "2026-12-16"),
     ClaudeArticleMeta(232, "uber-s-ciso-on-building-an-insider-threat-program-for-ai", "Uber's CISO on building an insider threat program for AI", "2026-10-13"),
     ClaudeArticleMeta(233, "how-block-orchestrates-claude-fable-across-thousands-of-pull-requests", "How Block orchestrates Claude Fable across thousands of pull requests", "2026-10-08"),
+    ClaudeArticleMeta(234, "how-comcast-booz-allen-use-claude-mythos-to-secure-their-codebases", "How Comcast and Booz Allen use Claude Mythos to find exploit chains and secure their codebases", "2026-10-06"),
 ]
 
 
