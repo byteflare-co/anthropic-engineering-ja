@@ -263,6 +263,7 @@ CLAUDE_ARTICLES: list[ClaudeArticleMeta] = [
     ClaudeArticleMeta(233, "how-block-orchestrates-claude-fable-across-thousands-of-pull-requests", "How Block orchestrates Claude Fable across thousands of pull requests", "2026-10-08"),
     ClaudeArticleMeta(234, "how-comcast-booz-allen-use-claude-mythos-to-secure-their-codebases", "How Comcast and Booz Allen use Claude Mythos to find exploit chains and secure their codebases", "2026-10-06"),
     ClaudeArticleMeta(235, "jpmorganchase-expands-claude-code", "JPMorganChase expands Claude Code to more employees across the firm", "2026-11-09"),
+    ClaudeArticleMeta(236, "talk-instead-of-type", "Talk instead of type with Claude in more apps and languages", "2026-12-17"),
 ]
 
 
