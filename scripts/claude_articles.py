@@ -267,6 +267,7 @@ CLAUDE_ARTICLES: list[ClaudeArticleMeta] = [
     ClaudeArticleMeta(237, "offer-zero-data-retention-with-enterprise-frontier-safeguards", "Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers", "2026-12-17"),
     ClaudeArticleMeta(238, "how-teams-evaluate-new-models", "How to evaluate new models: four best practices from six teams", "2026-12-17"),
     ClaudeArticleMeta(239, "the-path-to-an-ai-native-sdlc-where-and-how-to-start", "The path to an AI-native SDLC: where and how to start", "2026-12-17"),
+    ClaudeArticleMeta(240, "how-t-mobile-uses-claude", "How T-Mobile uses Claude to reimagine the customer experience", "2026-12-17"),
 ]
 
 
