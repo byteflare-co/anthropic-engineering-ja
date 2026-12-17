@@ -264,6 +264,7 @@ CLAUDE_ARTICLES: list[ClaudeArticleMeta] = [
     ClaudeArticleMeta(234, "how-comcast-booz-allen-use-claude-mythos-to-secure-their-codebases", "How Comcast and Booz Allen use Claude Mythos to find exploit chains and secure their codebases", "2026-10-06"),
     ClaudeArticleMeta(235, "jpmorganchase-expands-claude-code", "JPMorganChase expands Claude Code to more employees across the firm", "2026-11-09"),
     ClaudeArticleMeta(236, "talk-instead-of-type", "Talk instead of type with Claude in more apps and languages", "2026-12-17"),
+    ClaudeArticleMeta(237, "offer-zero-data-retention-with-enterprise-frontier-safeguards", "Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers", "2026-12-17"),
 ]
 
 
