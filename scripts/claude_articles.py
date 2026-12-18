@@ -269,6 +269,7 @@ CLAUDE_ARTICLES: list[ClaudeArticleMeta] = [
     ClaudeArticleMeta(239, "the-path-to-an-ai-native-sdlc-where-and-how-to-start", "The path to an AI-native SDLC: where and how to start", "2026-12-17"),
     ClaudeArticleMeta(240, "how-t-mobile-uses-claude", "How T-Mobile uses Claude to reimagine the customer experience", "2026-12-17"),
     ClaudeArticleMeta(241, "morgan-stanley-works-with-claude", "Morgan Stanley works with Claude to investigate financial differences and help fund administration", "2026-12-18"),
+    ClaudeArticleMeta(242, "seven-security-projects-defenders-start-now", "Seven security projects for defenders to start now", "2026-12-18"),
 ]
 
 
