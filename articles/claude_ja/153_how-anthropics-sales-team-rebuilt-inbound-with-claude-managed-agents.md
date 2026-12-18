@@ -84,4 +84,4 @@ title_ja: "Anthropic のセールスチームが Claude Managed Agents でイン
 
 *自分たちでも構築してみたいですか? [*Claude Managed Agents*](https://claude.com/blog/claude-managed-agents) について詳しくはこちら、あるいはセールスの取り組みにエージェントを取り入れることについて[私たちのチームにご相談ください](https://claude.com/contact-sales)。*
 
-*この記事は Carl Johnson が執筆し、Izzy Lee、Bobby Pourkazemi、Lina Ochman、Yana Gevorgyan、Jerico Johns、Taylre Duarte が協力しました。*
+*この記事は Carl Johnson が執筆し、Izzy Lee、Bobby P.、Lina Ochman、Yana Gevorgyan、Jerico Johns、Taylre Duarte が協力しました。*

@@ -83,4 +83,4 @@ Not long ago, inbound was a queue our team couldn't keep up with. Now it's a con
 
 *Ready to build your own? Learn more about* [*Claude Managed Agents*](https://claude.com/blog/claude-managed-agents), or [talk to our team](https://claude.com/contact-sales) about bringing agents to your sales motion.
 
-*This article was written by Carl Johnson, with contributions from Izzy Lee, Bobby Pourkazemi, Lina Ochman, Yana Gevorgyan, Jerico Johns, and Taylre Duarte.*
+*This article was written by Carl Johnson, with contributions from Izzy Lee, Bobby P., Lina Ochman, Yana Gevorgyan, Jerico Johns, and Taylre Duarte.*
