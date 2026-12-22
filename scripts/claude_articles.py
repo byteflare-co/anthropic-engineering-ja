@@ -271,6 +271,7 @@ CLAUDE_ARTICLES: list[ClaudeArticleMeta] = [
     ClaudeArticleMeta(241, "morgan-stanley-works-with-claude", "Morgan Stanley works with Claude to investigate financial differences and help fund administration", "2026-12-18"),
     ClaudeArticleMeta(242, "seven-security-projects-defenders-start-now", "Seven security projects for defenders to start now", "2026-12-18"),
     ClaudeArticleMeta(243, "salesforce-meir-amiel-on-why-safeguards-belong-in-architecture", "Salesforce’s Meir Amiel on why safeguards belong in architecture", "2026-12-18"),
+    ClaudeArticleMeta(244, "claude-3d-builds", "Turn ideas into physical objects with Claude 3D Builds", "2026-12-21"),
 ]
 
 
